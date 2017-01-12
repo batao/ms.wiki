@@ -1,0 +1,3 @@
+Minesweeperとは
+Minesweeper：マインスイーパー
+ゲームである。
